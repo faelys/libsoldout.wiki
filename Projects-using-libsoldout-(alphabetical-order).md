@@ -1,5 +1,3 @@
-# Projects using libsoldout (alphabetical order)
-
 Name                                     | Description
 ---------------------------------------- | -----------------------------------
 [cblog][]      | blog engine
