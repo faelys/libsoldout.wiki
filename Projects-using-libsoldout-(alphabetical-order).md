@@ -1,11 +1,11 @@
 Name                                  | Description
 ------------------------------------- | --------------------------------------
-[cblog][]                             | blog engine
-[jimsoldout][]                        | [Jim Tcl] binding to libsoldout
-[luasoldout][]                        | [Lua][] binding to libsoldout
-[p5-libsoldout][]                     | [Perl] extension for libsoldout
-[plastik][]                           | static site generator
-[TclSoldout][]                        | [Tcl] binding to libsoldout
+[cblog]                               | blog engine
+[jimsoldout]                          | [Jim Tcl] binding to libsoldout
+[luasoldout]                          | [Lua] binding to libsoldout
+[p5-libsoldout]                       | [Perl] extension for libsoldout
+[plastik]                             | static site generator
+[TclSoldout]                          | [Tcl] binding to libsoldout
 
 
 [cblog]:         https://fossil.etoilebsd.net/cblog/
