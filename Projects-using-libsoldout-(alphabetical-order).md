@@ -4,7 +4,6 @@ Name                                  | Description
 [jimsoldout]                          | [Jim Tcl] binding to libsoldout
 [luasoldout]                          | [Lua] binding to libsoldout
 [p5-libsoldout]                       | [Perl] extension for libsoldout
-[plastik]                             | static site generator
 [TclSoldout]                          | [Tcl] binding to libsoldout
 
 
@@ -15,6 +14,5 @@ Name                                  | Description
 [luasoldout]:    https://github.com/jturner/luasoldout
 [p5-libsoldout]: http://search.cpan.org/dist/libsoldout/
 [perl]:          https://www.perl.org/
-[plastik]:       https://f.juef.tk/plastik/
 [tcl]:           http://www.tcl.tk/
 [tclsoldout]:    https://f.juef.tk/tclsoldout/
